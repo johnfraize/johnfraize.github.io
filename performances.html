@@ -132,6 +132,16 @@
       background: rgba(255, 255, 255, 0.2);
       border-color: rgba(255, 255, 255, 0.4);
     }
+    .performance-video {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      max-height: 80vh;
+      margin: 0 auto;
+      border-radius: 8px;
+      background: #000;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
     .performance-link::after {
       content: ' ↗';
       opacity: 0.8;
@@ -149,6 +159,14 @@
   <div class="content">
     <section>
       <h1>Performance Links</h1>
+      
+      <div class="performance-item">
+        <h2 class="performance-title">Heart of Gold – Open Mic, December 2026</h2>
+        <video class="performance-video" controls preload="metadata" playsinline poster="videos/heartofgold-poster.jpg">
+          <source src="videos/heartofgold.mp4" type="video/mp4">
+          Your browser can't play this video. <a href="videos/heartofgold.mp4">Download it here.</a>
+        </video>
+      </div>
       
       <div class="performance-item">
         <h2 class="performance-title">My band rocking out at Luthiers</h2>
